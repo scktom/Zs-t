@@ -15,7 +15,7 @@ Ha elakadnál a telepítéssel itt találsz segítséget:
 Ezután kattins a GitHub oldalon lévő **Code**-ra és azon belül a **Local**, **Open with Visual Studio**.
 Ezzel elvileg megnyitja és letölti a projektet a saját gépedre. Ezt csak egyszer kell megcsinálnod többször nem.
 Ha ez nem müködne van itt egy leírás más megoldással:
-[Visual Studio Git használata](https://learn.microsoft.com/en-us/visualstudio/version-control/git-clone-repository?view=visualstudio#clone-a-github-repo-and-sign-in)
+[Visual Studio Git használata](https://learn.microsoft.com/hu-hu/visualstudio/version-control/git-clone-repository?view=visualstudio#clone-a-github-repo-and-sign-in)
 
 ## Használati utasítás
 
