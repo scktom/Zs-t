@@ -1,0 +1,28 @@
+<Solution>
+  <Folder Name="/Feladatok/">
+    <Project Path="Feladatok/10_Lecke/10_Lecke.csproj" />
+    <Project Path="Feladatok/11_Lecke/11_Lecke.csproj" />
+    <Project Path="Feladatok/1_Lecke/1_Lecke.csproj" />
+    <Project Path="Feladatok/2_Lecke/2_Lecke.csproj" />
+    <Project Path="Feladatok/3_Lecke/3_Lecke.csproj" />
+    <Project Path="Feladatok/4_Lecke/4_Lecke.csproj" />
+    <Project Path="Feladatok/5_Lecke/5_Lecke.csproj" />
+    <Project Path="Feladatok/6_Lecke/6_Lecke.csproj" />
+    <Project Path="Feladatok/7_Lecke/7_Lecke.csproj" />
+    <Project Path="Feladatok/8_Lecke/8_Lecke.csproj" />
+    <Project Path="Feladatok/9_Lecke/9_Lecke.csproj" />
+  </Folder>
+  <Folder Name="/Tananyagok/">
+    <Project Path="Tananyagok/Bemenetek/Bemenetek.csproj" />
+    <Project Path="Tananyagok/Ciklusok/Ciklusok.csproj" />
+    <Project Path="Tananyagok/Elagazasok/Elagazasok.csproj" />
+    <Project Path="Tananyagok/Fajlkezeles/Fajlkezeles.csproj" />
+    <Project Path="Tananyagok/Kiiratas/Kiiratas.csproj" />
+    <Project Path="Tananyagok/Konvertalas/Konvertalas.csproj" />
+    <Project Path="Tananyagok/Metodusok/Metodusok.csproj" />
+    <Project Path="Tananyagok/Operatorok/Operatorok.csproj" />
+    <Project Path="Tananyagok/Stringek/Stringek.csproj" />
+    <Project Path="Tananyagok/Tombok/Tombok.csproj" />
+    <Project Path="Tananyagok/Valtozok/Valtozok.csproj" />
+  </Folder>
+</Solution>
